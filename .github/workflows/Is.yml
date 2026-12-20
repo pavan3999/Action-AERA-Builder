@@ -25,7 +25,7 @@ on:
       nuke_volume_keys:
         description: "Disable the hardware volume keys (no overlay, no audio volume file updates)"
         required: false
-        default: true
+        default: false
         type: boolean
 
       aera_lite_patch:
